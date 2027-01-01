@@ -4,7 +4,7 @@
 llm:
   provider: "openai"  # openai / local / qwen / ernie
   model_name: "ark-code-latest"
-  api_key: "47eab4be-02bc-47a3-8b8d-1805f664ffc2"  # 从环境变量读取优先
+  api_key: ""  # 请勿在此硬编码密钥；留空则自动读取环境变量 OPENAI_API_KEY
   api_base: "https://ark.cn-beijing.volces.com/api/coding/v3"  # 自定义API地址
   temperature: 0.7
   max_tokens: 2048
@@ -44,7 +44,7 @@ agent:
 # 工具配置
 tools:
   enable_web_search: false
-  search_api_key: "https://serpapi.com/search?engine=google"  # Google Search API / SerpAPI key
+  search_api_key: ""  # SerpAPI / Google Search 密钥；留空则读取环境变量 SEARCH_API_KEY
   search_engine_id: ""
   max_search_results: 5
 

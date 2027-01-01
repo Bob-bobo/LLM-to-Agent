@@ -69,7 +69,11 @@ pip install -r requirements.txt
 ```
 
 ### 配置模型
-编辑 `configs/default.yaml`，配置你的LLM API密钥或本地模型路径。
+推荐通过环境变量提供密钥，**不要把密钥写进 `configs/default.yaml` 提交到仓库**：
+```bash
+export OPENAI_API_KEY="你的密钥"   # 兼容 OpenAI / 火山方舟等 OpenAI 协议服务
+```
+`configs/default.yaml` 中 `llm.api_key` 留空即自动读取 `OPENAI_API_KEY`；如需自定义模型名 / API 地址 / 本地模型路径，再编辑该文件。
 
 ### 启动演示
 ```bash
