@@ -221,3 +221,28 @@ code/web/node_modules
 *.splite3
 
 node_modules/
+
+# === 仓库卫生（IDE / 构建缓存 / 本地数据 / 私有配置）===
+# IDE 配置
+.idea/
+*.iml
+.vscode/
+
+# Gradle / Android 构建缓存
+.gradle/
+**/build/
+local.properties
+
+# 本地向量库 / 数据库 / 日志（运行时生成，勿提交）
+**/chroma_db/
+*.sqlite3
+*.sqlite3-journal
+**/data/logs/
+
+# 微信小程序私有配置
+project.private.config.json
+
+# 模型权重 / 大二进制（建议用 Git LFS 或外部存储）
+*.pth
+*.ckpt
+*.safetensors
