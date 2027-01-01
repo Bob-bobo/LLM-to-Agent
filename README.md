@@ -64,11 +64,12 @@ LLM-to-Agent/
 │   ├── llm/                     # LLM 基础 / 预训练 / 模型评测 / DeepSeek
 │   ├── multi/                   # 多模态（ViT / VAE / DiT / TTM）
 │   └── web/                     # Node.js Web 演示
+├── 💼 interview/                # 面试题库 + 逐题详解（16 题）
 ├── README.md / README_EN.md     # 项目说明（中 / 英）
 └── CONTRIBUTING.md              # 贡献指南
 ```
 
-> 💡 面试题库与学习路线见下文；逐题详解正在整理中，知识笔记见 [`note/`](./note/)。
+> 💡 面试题库与逐题详解见 [`interview/`](./interview/)；知识笔记见 [`note/`](./note/)。
 
 ---
 
@@ -185,7 +186,7 @@ LLM-to-Agent/
 
 </details>
 
-> 📎 以上为高频考点自测清单，**逐题详解整理中**。配套知识笔记见 [`note/`](./note/)（预训练 / 微调 / 推理部署 / 基础理论）。
+> 📎 以上为高频考点自测清单，**逐题详解见 [interview/](./interview/README.md)**（基础理论 / 工程实践 / 系统设计）。配套知识笔记见 [`note/`](./note/)。
 
 ---
 
@@ -215,7 +216,7 @@ LLM-to-Agent/
 | [推理部署](./note/) | 推理加速 / 生成部署 / 多模态推理（`note/模型推理-*`） |
 | [Agent 实战](./code/agent/) | chatflow / bob_pet / house / HermesAgent / mini-claude / study |
 | [模型评测](./code/llm/model_evaluation/) | GLM MaaS 基准评测 |
-| [面试题库](#-面试经验) | 高频考点自测清单（详解整理中） |
+| [面试题库](./interview/) | 高频考点 + 逐题详解（基础 / 工程 / 系统设计） |
 
 ---
 

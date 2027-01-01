@@ -64,11 +64,12 @@ LLM-to-Agent/
 │   ├── llm/                     # LLM basics / pre-training / evaluation / DeepSeek
 │   ├── multi/                   # Multimodal (ViT / VAE / DiT / TTM)
 │   └── web/                     # Node.js web demo
+├── 💼 interview/                # Interview question bank + detailed answers (16 Qs, Chinese)
 ├── README.md / README_EN.md     # Project docs (Chinese / English)
 └── CONTRIBUTING.md              # Contribution guide
 ```
 
-> 💡 See below for the interview question bank and learning path. Detailed answers are being written; knowledge notes live in [`note/`](./note/).
+> 💡 Interview question bank with detailed answers: [`interview/`](./interview/). Knowledge notes: [`note/`](./note/).
 
 ---
 
@@ -185,7 +186,7 @@ LLM-to-Agent/
 
 </details>
 
-> 📎 The above is a high-frequency self-test checklist; **detailed answers are being written**. Companion knowledge notes live in [`note/`](./note/) (pre-training / fine-tuning / inference serving / fundamentals, in Chinese).
+> 📎 The above is a high-frequency self-test checklist; **detailed answers in [interview/](./interview/README.md)** (fundamentals / engineering / system design, in Chinese). Companion notes: [`note/`](./note/).
 
 ---
 
@@ -215,7 +216,7 @@ The following tool components are planned and **not yet implemented in this repo
 | [Inference & Deployment](./note/) | Acceleration / serving / multimodal inference (`note/模型推理-*`) |
 | [Agent Practice](./code/agent/) | chatflow / bob_pet / house / HermesAgent / mini-claude / study |
 | [Model Evaluation](./code/llm/model_evaluation/) | GLM MaaS benchmark |
-| [Interview Questions](#-interview-experience) | High-frequency self-test checklist (answers in progress) |
+| [Interview Questions](./interview/) | High-frequency questions + detailed answers (fundamentals / engineering / system design) |
 
 ---
 
