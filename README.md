@@ -65,6 +65,7 @@ LLM-to-Agent/
 │   ├── multi/                   # 多模态（ViT / VAE / DiT / TTM）
 │   └── web/                     # Node.js Web 演示
 ├── 💼 interview/                # 面试题库 + 逐题详解（16 题）
+├── ✍️ handwrite/                # 手撕代码（可运行 PyTorch，7 题）
 ├── 🧱 stack/                    # 全栈原理（硬件→驱动→框架→服务器→应用）
 ├── README.md / README_EN.md     # 项目说明（中 / 英）
 └── CONTRIBUTING.md              # 贡献指南
@@ -219,6 +220,7 @@ LLM-to-Agent/
 | [全栈原理](./stack/) | 硬件 / 驱动算子 / 训练框架 / 推理服务器 / 应用分层详解 |
 | [模型评测](./code/llm/model_evaluation/) | GLM MaaS 基准评测 |
 | [面试题库](./interview/) | 高频考点 + 逐题详解（基础 / 工程 / 系统设计） |
+| [手撕代码](./handwrite/) | 可运行 PyTorch：MHA / RoPE / LoRA / KV Cache / 采样 / BPE |
 
 ---
 

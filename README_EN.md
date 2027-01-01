@@ -65,6 +65,7 @@ LLM-to-Agent/
 │   ├── multi/                   # Multimodal (ViT / VAE / DiT / TTM)
 │   └── web/                     # Node.js web demo
 ├── 💼 interview/                # Interview question bank + detailed answers (16 Qs, Chinese)
+├── ✍️ handwrite/                # Hand-written implementations (runnable PyTorch, 7 topics)
 ├── 🧱 stack/                    # Full-stack principles (hardware→driver→framework→serving→app, Chinese)
 ├── README.md / README_EN.md     # Project docs (Chinese / English)
 └── CONTRIBUTING.md              # Contribution guide
@@ -219,6 +220,7 @@ The following tool components are planned and **not yet implemented in this repo
 | [Full-Stack Principles](./stack/) | Hardware / drivers / frameworks / serving engines / applications (Chinese) |
 | [Model Evaluation](./code/llm/model_evaluation/) | GLM MaaS benchmark |
 | [Interview Questions](./interview/) | High-frequency questions + detailed answers (fundamentals / engineering / system design) |
+| [Hand-written Code](./handwrite/) | Runnable PyTorch: MHA / RoPE / LoRA / KV Cache / sampling / BPE |
 
 ---
 
