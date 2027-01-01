@@ -2,11 +2,11 @@
 
 <div align="center">
 
-[![GitHub stars](https://github.com/Bob-bobo/LLM-to-Agent?style=social)](https://github.com/Bob-bobo/LLM-to-Agent/stargazers)
-[![GitHub forks](https://github.com/Bob-bobo/LLM-to-Agent?style=social)](https://github.com/Bob-bobo/LLM-to-Agent/network/members)
+[![GitHub stars](https://img.shields.io/github/stars/Bob-bobo/LLM-to-Agent?style=social)](https://github.com/Bob-bobo/LLM-to-Agent/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/Bob-bobo/LLM-to-Agent?style=social)](https://github.com/Bob-bobo/LLM-to-Agent/network/members)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Last Commit](https://img.shields.io/github/last-commit/yourusername/awesome-llm-learning/main)](https://github.com/yourusername/awesome-llm-learning/commits/main)
+[![Last Commit](https://img.shields.io/github/last-commit/Bob-bobo/LLM-to-Agent/master)](https://github.com/Bob-bobo/LLM-to-Agent/commits/master)
 
 > **大模型（LLM & Multimodal）到Agent的学习路线、实战经验与面试指南**  
 > 从入门到进阶，从理论到实践，一起探索大模型的技术边界。
@@ -47,25 +47,28 @@
 ## <a name="content-overview"></a>📚 内容概览
 
 ```
-awesome-llm-learning/
-├── 📖 learning-paths/          # 学习路线
-│   ├── LLM-fundamentals/       # LLM 基础理论
-│   ├── multimodal/            # 多模态模型
-│   ├── training/              # 模型训练
-│   ├── inference/             # 模型推理与部署
-│   └── infra/                 # 大模型 Infra
-├── 💼 interview/              # 面试经验
-│   ├── algorithm/             # 算法岗位
-│   ├── engineering/           # 工程岗位
-│   └── infra/                 # Infra 岗位
-├── 🛠️ tools/                  # Infra 工具组件
-│   ├── inference-optimization/# 推理优化
-│   ├── training-optimization/ # 训练加速
-│   └── evaluation/            # 模型评测
-├── 📝 notes/                  # 实战笔记
-├── 📚 resources/              # 学习资源
-└── CONTRIBUTING.md            # 贡献指南
+LLM-to-Agent/
+├── 📝 note/                     # 训推知识笔记（14 篇）
+│   ├── 基础知识-*               # 大模型理论 / 多模态 / 缩写 / LangChain
+│   ├── 预训练-*                 # 预训练 / 数据准备 / 分词器 / 训练参数
+│   ├── 微调-*                   # 监督微调 / 数据准备 / LoRA 实操
+│   └── 模型推理-*               # 推理加速 / 生成部署 / 多模态推理
+├── 🛠️ code/                     # 实战代码
+│   ├── agent/                   # Agent 项目集
+│   │   ├── chatflow/            # Python ReAct + RAG Agent（Streamlit）
+│   │   ├── bob_pet/             # Electron 桌面宠物 Agent
+│   │   ├── house/               # 微信小程序（AI 购房助手）
+│   │   ├── llm_app/HermesAgent/ # Android Agent 应用（Kotlin）
+│   │   ├── claude/mini-claude/  # TypeScript 迷你 Claude Code
+│   │   └── study/               # Agent 学习子项目（ReAct/RL/记忆 RAG 等）
+│   ├── llm/                     # LLM 基础 / 预训练 / 模型评测 / DeepSeek
+│   ├── multi/                   # 多模态（ViT / VAE / DiT / TTM）
+│   └── web/                     # Node.js Web 演示
+├── README.md / README_EN.md     # 项目说明（中 / 英）
+└── CONTRIBUTING.md              # 贡献指南
 ```
+
+> 💡 面试题库与学习路线见下文；逐题详解正在整理中，知识笔记见 [`note/`](./note/)。
 
 ---
 
@@ -182,22 +185,22 @@ awesome-llm-learning/
 
 </details>
 
-> 📎 查看完整面试题库：[interview/README.md](./interview/README.md)
+> 📎 以上为高频考点自测清单，**逐题详解整理中**。配套知识笔记见 [`note/`](./note/)（预训练 / 微调 / 推理部署 / 基础理论）。
 
 ---
 
-## 🛠️ Infra 组件
+## 🛠️ Infra 组件（路线图）
 
-基于社区实践需求，我们正在孵化的工具组件：
+以下为规划中的工具组件，**尚未在仓库中实现**，欢迎认领贡献：
 
 | 组件 | 描述 | 状态 |
 |------|------|------|
-| **llm-serve** | 轻量级 LLM 推理服务框架 | 🚧 开发中 |
-| **quant-toolkit** | 量化训练与评估工具集 | 🚧 开发中 |
+| **llm-serve** | 轻量级 LLM 推理服务框架 | 📋 规划中 |
+| **quant-toolkit** | 量化训练与评估工具集 | 📋 规划中 |
 | **train-benchmark** | 分布式训练性能评测工具 | 📋 规划中 |
 | **prompt-eval** | Prompt 效果评测平台 | 📋 规划中 |
 
-> ⚠️ 组件仍在积极开发中，欢迎贡献！
+> ✅ 已有的评测代码可参考 [`code/agent/chatflow/evaluation/`](./code/agent/chatflow/evaluation/) 与 [`code/llm/model_evaluation/`](./code/llm/model_evaluation/)。
 
 ---
 
@@ -205,12 +208,14 @@ awesome-llm-learning/
 
 | 分类 | 内容 |
 |------|------|
-| [LLM 基础理论](./learning-paths/LLM-fundamentals/) | Transformer / Attention / 主流模型架构 |
-| [多模态学习](./learning-paths/multimodal/) | Vision-Language / Audio-Language / 多模态融合 |
-| [模型训练](./learning-paths/training/) | Pre-training / SFT / RLHF / PEFT |
-| [推理部署](./learning-paths/inference/) | 量化 / 优化 / 服务化 / 硬件加速 |
-| [Infra 实践](./learning-paths/infra/) | 分布式训练 / 推理引擎 / MLOps |
-| [面试经验](./interview/) | 岗位面经 / 题库 / 系统设计 |
+| [LLM 基础理论](./note/) | 大模型理论 / 缩写整理 / LangChain（`note/基础知识-*`） |
+| [多模态学习](./code/multi/) | ViT / VAE / DiT / TTM 实现 + `note/基础知识-多模态分类认识.md` |
+| [预训练](./code/llm/pre_train/) | 数据准备 / 分词器 / 训练参数（`note/预训练-*`） |
+| [模型微调](./note/) | 监督微调 / 数据准备 / LoRA 实操（`note/微调-*`） |
+| [推理部署](./note/) | 推理加速 / 生成部署 / 多模态推理（`note/模型推理-*`） |
+| [Agent 实战](./code/agent/) | chatflow / bob_pet / house / HermesAgent / mini-claude / study |
+| [模型评测](./code/llm/model_evaluation/) | GLM MaaS 基准评测 |
+| [面试题库](#-面试经验) | 高频考点自测清单（详解整理中） |
 
 ---
 
@@ -275,8 +280,7 @@ git push origin feature/your-feature-name
 
 ## 📬 联系方式
 
-- 🐛 问题反馈：[GitHub Issues](https://github.com/Bob-bobo/lm-Interview/issues)
-- 💬 讨论交流：[GitHub Discussions]()
+- 🐛 问题反馈：[GitHub Issues](https://github.com/Bob-bobo/LLM-to-Agent/issues)
 - 📧 邮件联系：1297802531@qq.com
 
 ---

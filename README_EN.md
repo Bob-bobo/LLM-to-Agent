@@ -2,11 +2,11 @@
 
 <div align="center">
 
-[![GitHub stars](https://github.com/Bob-bobo/LLM-to-Agent?style=social)](https://github.com/Bob-bobo/LLM-to-Agent/stargazers)
-[![GitHub forks](https://github.com/Bob-bobo/LLM-to-Agent?style=social)](https://github.com/Bob-bobo/LLM-to-Agent/network/members)
+[![GitHub stars](https://img.shields.io/github/stars/Bob-bobo/LLM-to-Agent?style=social)](https://github.com/Bob-bobo/LLM-to-Agent/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/Bob-bobo/LLM-to-Agent?style=social)](https://github.com/Bob-bobo/LLM-to-Agent/network/members)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Last Commit](https://img.shields.io/github/last-commit/yourusername/awesome-llm-learning/main)](https://github.com/yourusername/awesome-llm-learning/commits/main)
+[![Last Commit](https://img.shields.io/github/last-commit/Bob-bobo/LLM-to-Agent/master)](https://github.com/Bob-bobo/LLM-to-Agent/commits/master)
 
 > **Learning Route, Practical Experience, and Interview Guide from Large Models (LLM & Multimodal) to Agents**
 > From beginner to advanced, from theory to practice, let's explore the technical boundaries of large models together.
@@ -47,25 +47,28 @@ Large Models (Large Language Models / Multimodal Models) are profoundly changing
 ## <a name="content-overview"></a>📚 Content Overview
 
 ```
-awesome-llm-learning/
-├── 📖 learning-paths/          # Learning Paths
-│   ├── LLM-fundamentals/       # LLM Fundamentals
-│   ├── multimodal/            # Multimodal Models
-│   ├── training/              # Model Training
-│   ├── inference/             # Model Inference and Deployment
-│   └── infra/                 # Large Model Infra
-├── 💼 interview/              # Interview Experience
-│   ├── algorithm/             # Algorithm Positions
-│   ├── engineering/           # Engineering Positions
-│   └── infra/                 # Infra Positions
-├── 🛠️ tools/                  # Infra Tool Components
-│   ├── inference-optimization/# Inference Optimization
-│   ├── training-optimization/ # Training Acceleration
-│   └── evaluation/            # Model Evaluation
-├── 📝 notes/                  # Practical Notes
-├── 📚 resources/              # Learning Resources
-└── CONTRIBUTING.md            # Contribution Guide
+LLM-to-Agent/
+├── 📝 note/                     # Training & inference knowledge notes (14 docs, Chinese)
+│   ├── 基础知识-*               # LLM theory / multimodal / abbreviations / LangChain
+│   ├── 预训练-*                 # Pre-training / data prep / tokenizer / hyperparameters
+│   ├── 微调-*                   # SFT / data prep / LoRA hands-on
+│   └── 模型推理-*               # Inference acceleration / serving / multimodal inference
+├── 🛠️ code/                     # Hands-on code
+│   ├── agent/                   # Agent projects
+│   │   ├── chatflow/            # Python ReAct + RAG Agent (Streamlit)
+│   │   ├── bob_pet/             # Electron desktop-pet Agent
+│   │   ├── house/               # WeChat mini-program (AI home-buying assistant)
+│   │   ├── llm_app/HermesAgent/ # Android Agent app (Kotlin)
+│   │   ├── claude/mini-claude/  # TypeScript mini Claude Code
+│   │   └── study/               # Agent learning sub-projects (ReAct/RL/memory RAG)
+│   ├── llm/                     # LLM basics / pre-training / evaluation / DeepSeek
+│   ├── multi/                   # Multimodal (ViT / VAE / DiT / TTM)
+│   └── web/                     # Node.js web demo
+├── README.md / README_EN.md     # Project docs (Chinese / English)
+└── CONTRIBUTING.md              # Contribution guide
 ```
+
+> 💡 See below for the interview question bank and learning path. Detailed answers are being written; knowledge notes live in [`note/`](./note/).
 
 ---
 
@@ -182,22 +185,22 @@ awesome-llm-learning/
 
 </details>
 
-> 📎 View the complete interview question bank: [interview/README.md](./interview/README.md)
+> 📎 The above is a high-frequency self-test checklist; **detailed answers are being written**. Companion knowledge notes live in [`note/`](./note/) (pre-training / fine-tuning / inference serving / fundamentals, in Chinese).
 
 ---
 
-## 🛠️ Infra Components
+## 🛠️ Infra Components (Roadmap)
 
-Based on community practical needs, we are incubating the following tool components:
+The following tool components are planned and **not yet implemented in this repo**; contributions welcome:
 
 | Component | Description | Status |
 |------|------|------|
-| **llm-serve** | Lightweight LLM inference service framework | 🚧 Under Development |
-| **quant-toolkit** | Quantization training and evaluation toolkit | 🚧 Under Development |
+| **llm-serve** | Lightweight LLM inference service framework | 📋 Planned |
+| **quant-toolkit** | Quantization training and evaluation toolkit | 📋 Planned |
 | **train-benchmark** | Distributed training performance benchmarking tool | 📋 Planned |
 | **prompt-eval** | Prompt effect evaluation platform | 📋 Planned |
 
-> ⚠️ Components are still under active development, contributions are welcome!
+> ✅ Existing evaluation code: [`code/agent/chatflow/evaluation/`](./code/agent/chatflow/evaluation/) and [`code/llm/model_evaluation/`](./code/llm/model_evaluation/).
 
 ---
 
@@ -205,12 +208,14 @@ Based on community practical needs, we are incubating the following tool compone
 
 | Category | Content |
 |------|------|
-| [LLM Fundamentals](./learning-paths/LLM-fundamentals/) | Transformer / Attention / Mainstream Model Architectures |
-| [Multimodal Learning](./learning-paths/multimodal/) | Vision-Language / Audio-Language / Multimodal Fusion |
-| [Model Training](./learning-paths/training/) | Pre-training / SFT / RLHF / PEFT |
-| [Inference & Deployment](./learning-paths/inference/) | Quantization / Optimization / Serving / Hardware Acceleration |
-| [Infra Practice](./learning-paths/infra/) | Distributed Training / Inference Engines / MLOps |
-| [Interview Experience](./interview/) | Position Interview Experiences / Question Banks / System Design |
+| [LLM Fundamentals](./note/) | LLM theory / abbreviations / LangChain (`note/基础知识-*`) |
+| [Multimodal Learning](./code/multi/) | ViT / VAE / DiT / TTM implementations |
+| [Pre-training](./code/llm/pre_train/) | Data prep / tokenizer / hyperparameters (`note/预训练-*`) |
+| [Fine-tuning](./note/) | SFT / data prep / LoRA hands-on (`note/微调-*`) |
+| [Inference & Deployment](./note/) | Acceleration / serving / multimodal inference (`note/模型推理-*`) |
+| [Agent Practice](./code/agent/) | chatflow / bob_pet / house / HermesAgent / mini-claude / study |
+| [Model Evaluation](./code/llm/model_evaluation/) | GLM MaaS benchmark |
+| [Interview Questions](#-interview-experience) | High-frequency self-test checklist (answers in progress) |
 
 ---
 
@@ -275,8 +280,7 @@ This project is inspired by the following open-source projects:
 
 ## 📬 Contact Information
 
-- 🐛 Issue Feedback: [GitHub Issues](https://github.com/Bob-bobo/lm-Interview/issues)
-- 💬 Discussion: [GitHub Discussions]()
+- 🐛 Issue Feedback: [GitHub Issues](https://github.com/Bob-bobo/LLM-to-Agent/issues)
 - 📧 Email Contact: 1297802531@qq.com
 
 ---
